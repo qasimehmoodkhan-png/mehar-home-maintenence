@@ -1,0 +1,97 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #091A36;
+  --color-navy-deep: #05122B;
+  --color-navy-light: #122B5C;
+  --color-gold: #C5A059;
+  --color-gold-light: #D8BC82;
+  --color-gold-pale: #F5EDD8;
+  --color-cream: #F8F5F0;
+  --color-stone-text: #3D3A36;
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Outfit", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Outfit", system-ui, sans-serif;
+  background-color: #F8F5F0;
+  color: #3D3A36;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: #C5A05944;
+  color: #091A36;
+}
+
+/* Subtle gold gradient text */
+.text-gradient-gold {
+  background: linear-gradient(135deg, #C5A059 0%, #E8C98A 60%, #C5A059 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Gold shimmer animation */
+@keyframes shimmer {
+  0% { background-position: -200% center; }
+  100% { background-position: 200% center; }
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, #C5A059, #E8C98A, #C5A059);
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 4s linear infinite;
+}
+
+/* Floating widget pulse */
+@keyframes float-pulse {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(197,160,89,0.5); }
+  50% { box-shadow: 0 0 0 14px rgba(197,160,89,0); }
+}
+
+.pulse-ring {
+  animation: float-pulse 2.5s ease-in-out infinite;
+}
+
+@keyframes floaty {
+  0%, 100% { transform: translateY(0) rotate(-1.5deg); }
+  50% { transform: translateY(-16px) rotate(1.5deg); }
+}
+
+.animate-floaty {
+  animation: floaty 6s ease-in-out infinite;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-up {
+  animation: fadeInUp 0.35s ease-out both;
+}
+
+/* Card hover lift */
+.card-lift {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card-lift:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(9,26,54,0.12);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #F8F5F0; }
+::-webkit-scrollbar-thumb { background: #C5A059; border-radius: 99px; }
+::-webkit-scrollbar-thumb:hover { background: #A8823C; }
