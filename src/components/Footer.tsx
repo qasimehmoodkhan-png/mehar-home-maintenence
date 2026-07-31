@@ -41,13 +41,31 @@ export default function Footer() {
             <div className="space-y-1 text-sm text-white/60">
               <div><a href="tel:+923167085236" className="hover:text-gold transition-colors">Phone: +92 316 7085236</a></div>
               <div><a href="https://wa.me/923167085236" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">WhatsApp: Same Number</a></div>
-              <div>Location: D-12 Markaz, Islamabad</div>
+              <div>
+                <a
+                  href="https://maps.google.com/?cid=669518067222834166"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-gold transition-colors"
+                >
+                  Location: D-12 Markaz, Islamabad
+                </a>
+              </div>
             </div>
           </div>
 
           {/* Map embed */}
           <div>
-            <h4 className="text-white font-display text-xl font-bold mb-4">Find Us — D-12 Markaz</h4>
+            <h4 className="text-white font-display text-xl font-bold mb-4">
+              <a
+                href="https://maps.google.com/?cid=669518067222834166"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="hover:text-gold transition-colors"
+              >
+                Find Us — D-12 Markaz
+              </a>
+            </h4>
             <div className="rounded-2xl overflow-hidden border border-white/10 shadow-2xl shadow-black/30">
               <iframe
                 title="Mehar Home Maintenance — D-12 Markaz, Islamabad"
