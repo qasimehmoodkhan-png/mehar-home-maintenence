@@ -66,13 +66,12 @@ export default function Footer() {
                 Find Us — D-12 Markaz
               </a>
             </h4>
-            <div className="rounded-2xl overflow-hidden border border-white/10 shadow-2xl shadow-black/30">
+            <div className="rounded-2xl overflow-hidden border border-white/10 shadow-2xl shadow-black/30 h-[220px]">
               <iframe
-                title="Mehar Home Maintenance — D-12 Markaz, Islamabad"
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3301.261688576087!2d73.059694!3d33.643454!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fe4a8e2e777f7fd%3A0x8e8e7e7e1a9c2e2!2sD-12%20Markaz%2C%20Islamabad%2C%20Pakistan!5e0!3m2!1sen!2s!4v1750000000000!5m2!1sen!2s"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.467888741366!2d72.9735!3d33.7058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbdee845ff6a9%3A0x944a9b228687eb86!2sMehar%20home%20maintenance!5e0!3m2!1sen!2spk!4v1700000000000!5m2!1sen!2spk"
                 width="100%"
-                height="220"
-                style={{ border: 0, filter: "grayscale(0.35) contrast(1.05)" }}
+                height="100%"
+                style={{ border: 0 }}
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
