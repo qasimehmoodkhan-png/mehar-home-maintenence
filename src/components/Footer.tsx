@@ -43,7 +43,7 @@ export default function Footer() {
               <div><a href="https://wa.me/923167085236" target="_blank" rel="noopener noreferrer" className="hover:text-gold transition-colors">WhatsApp: Same Number</a></div>
               <div>
                 <a
-                  href="https://maps.google.com/?cid=669518067222834166"
+                  href="https://www.google.com/maps/search/?api=1&query=Mehar+home+maintenance+D-12+Islamabad"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="hover:text-gold transition-colors"
@@ -58,7 +58,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-display text-xl font-bold mb-4">
               <a
-                href="https://maps.google.com/?cid=669518067222834166"
+                href="https://www.google.com/maps/search/?api=1&query=Mehar+home+maintenance+D-12+Islamabad"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="hover:text-gold transition-colors"
@@ -68,7 +68,7 @@ export default function Footer() {
             </h4>
             <div className="rounded-2xl overflow-hidden border border-white/10 shadow-2xl shadow-black/30 h-[220px]">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3319.467888741366!2d72.9735!3d33.7058!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x38dfbdee845ff6a9%3A0x944a9b228687eb86!2sMehar%20home%20maintenance!5e0!3m2!1sen!2spk!4v1700000000000!5m2!1sen!2spk"
+                src="https://maps.google.com/maps?q=Mehar%20home%20maintenance%20D-12%20Islamabad&t=&z=15&ie=UTF8&iwloc=&output=embed"
                 width="100%"
                 height="100%"
                 style={{ border: 0 }}
